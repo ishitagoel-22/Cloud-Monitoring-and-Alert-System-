@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cloud Monitoring System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>☁️ Cloud Monitoring & Alert System</h1>
+    <p class="live">
+      ● System Active |
+      <span id="clock"></span>
+    </p>
+  </div>
+
+  <!-- SUMMARY CARDS -->
+  <div class="cards">
+    <div class="card">
+      <h2 id="total">-</h2>
+      <p>Total Servers</p>
+    </div>
+    <div class="card">
+      <h2 class="green" id="run">-</h2>
+      <p>Running</p>
+    </div>
+    <div class="card">
+      <h2 class="red" id="alc">-</h2>
+      <p>Active Alerts</p>
+    </div>
+    <div class="card">
+      <h2 class="yellow">3</h2>
+      <p>IAM Users</p>
+    </div>
+  </div>
+
+  <!-- EC2 SERVERS -->
+  <div class="box">
+    <h3>🖥️ EC2 Server Status</h3>
+    <div id="serverList">Loading...</div>
+  </div>
+
+  <!-- CPU -->
+  <div class="box">
+    <h3>📊 CPU Utilization (CloudWatch)</h3>
+    <div id="cpuBars">Loading...</div>
+  </div>
+
+  <!-- MEMORY -->
+  <div class="box">
+    <h3>💾 Memory Usage</h3>
+    <div id="memBars">Loading...</div>
+  </div>
+
+  <!-- DISK -->
+  <div class="box">
+    <h3>🗄️ Disk Usage</h3>
+    <div id="diskBars">Loading...</div>
+  </div>
+
+  <!-- ALERTS -->
+  <div class="box">
+    <h3>🚨 Alerts & Notifications (SNS)</h3>
+    <div id="alerts">Loading...</div>
+  </div>
+
+  <!-- IAM -->
+  <div class="box">
+    <h3>👥 IAM Users & Access Control</h3>
+    <div class="row">
+      <span>👤 admin-user</span>
+      <span class="badge green">
+        Administrator
+      </span>
+    </div>
+    <div class="row">
+      <span>👤 developer-user</span>
+      <span class="badge yellow">
+        Power User
+      </span>
+    </div>
+    <div class="row">
+      <span>👤 analyst-user</span>
+      <span class="badge grey">
+        Read Only
+      </span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

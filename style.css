@@ -1,0 +1,154 @@
+/* Page */
+body {
+  background: #0a0e27;
+  color: white;
+  font-family: Arial;
+  padding: 20px;
+  margin: 0;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(
+    135deg, #1a1f3a, #0d1226);
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 20px;
+  border: 1px solid #00d4ff;
+}
+
+.header h1 {
+  color: #00d4ff;
+  margin: 0;
+  font-size: 24px;
+}
+
+.header p {
+  color: #aaa;
+  margin: 5px 0 0;
+}
+
+.live {
+  color: #00ff88 !important;
+  font-size: 14px;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  flex: 1;
+  background: #1a1f3a;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #00d4ff;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card h2 {
+  font-size: 38px;
+  color: #00d4ff;
+  margin: 0;
+}
+
+.card p {
+  color: #aaa;
+  margin: 8px 0 0;
+  font-size: 13px;
+}
+
+/* Box */
+.box {
+  background: #1a1f3a;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #1e2a4a;
+}
+
+.box h3 {
+  color: #00d4ff;
+  margin-top: 0;
+  font-size: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #1e2a4a;
+}
+
+/* Row */
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0a0e27;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+/* Colors */
+.green  { color: #00ff88; }
+.red    { color: #ff4444; }
+.yellow { color: #ffaa00; }
+.grey   { color: #aaaaaa; }
+
+/* Badges */
+.badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.badge.green {
+  background: #00ff8822;
+  color: #00ff88;
+  border: 1px solid #00ff88;
+}
+
+.badge.yellow {
+  background: #ffaa0022;
+  color: #ffaa00;
+  border: 1px solid #ffaa00;
+}
+
+.badge.grey {
+  background: #aaaaaa22;
+  color: #aaaaaa;
+  border: 1px solid #aaaaaa;
+}
+
+/* Progress Bar */
+.bar-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  font-size: 13px;
+  color: #aaa;
+}
+
+.track {
+  background: #0a0e27;
+  border-radius: 10px;
+  height: 20px;
+  margin-bottom: 15px;
+}
+
+.bar {
+  height: 20px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 11px;
+  line-height: 20px;
+  color: white;
+  transition: width 0.5s ease;
+}
